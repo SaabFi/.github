@@ -1,5 +1,3 @@
-# SaabFi
-
 We're building financial tools on Base. Our first product, Small Loans, is for people who want to borrow against bitcoin without selling it.
 
 Borrowers use Coinbase Wrapped BTC (cbBTC) as collateral for loans of 1 to 1,000 USDC. Each loan has a fixed interest rate and a 60-day term.
